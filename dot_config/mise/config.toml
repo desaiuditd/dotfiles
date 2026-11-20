@@ -1,3 +1,16 @@
+[settings]
+node.corepack = true
+
+[settings.github]
+credential_command = "gh auth token"
+use_git_credentials = true
+
+[shell_alias]
+# https://github.com/orgs/pnpm/discussions/3383#discussioncomment-16247139
+# https://github.com/nodejs/corepack/issues/833
+"pn" = "pnpm"
+"pnx" = "pnpm dlx"
+
 [tools]
 "aqua:go-task/task" = "latest"
 "aqua:kdash-rs/kdash" = "latest"
@@ -44,16 +57,3 @@ rtk = "latest"
 starship = "latest"
 yq = "latest"
 zoxide = "latest"
-
-[settings]
-node.corepack = true
-
-[settings.github]
-credential_command = "gh auth token"
-use_git_credentials = true
-
-[shell_alias]
-# https://github.com/orgs/pnpm/discussions/3383#discussioncomment-16247139
-# https://github.com/nodejs/corepack/issues/833
-"pn" = "pnpm"
-"pnx" = "pnpm dlx"
