@@ -1,49 +1,8 @@
 cask_args appdir: "~/Applications", require_sha: true
 
-brew "git"
-brew "hostess"
-brew "htop"
-brew "iredis"
-brew "mtr"
-brew "openjdk"
-brew "rsync"
-brew "sqlite-rsync"
-brew "sqlite"
-brew "teamookla/speedtest/speedtest", trusted: true
-brew "wget"
-brew "zsh-autocomplete"
-brew "zsh-completions"
-brew "zsh-syntax-highlighting"
-
-cask "altair-graphql-client"
-cask "bitwarden"
-cask "homebrew-app"
-cask "brave-browser"
-cask "clocker", args: { appdir: "/Applications" } # This app needs to be in /Applications to work properly
-cask "cmux"
-cask "cyberduck"
-cask "datagrip"
-cask "font-fira-code-nerd-font"
-cask "fork"
-cask "iptvnator"
-cask "keycastr"
-cask "librewolf"
-cask "minimax-ai/tap/minimax-code", args: { language: "en" }
 cask "ngrok"
-cask "obsidian"
-cask "orbstack"
-cask "raspberry-pi-imager"
-cask "raycast"
-cask "redis-insight"
-cask "rustdesk"
-cask "tailscale-app" # This app is not respecting the appdir setting.
-cask "telegram"
-cask "visual-studio-code"
 cask "vlc"
-cask "voiceink"
-cask "whatsapp"
 cask "xykong/tap/flux-markdown"
-cask "zoom" # This app is not respecting the appdir setting.
 
 if File.exist?(File.expand_path("~/.Brewfile.local"))
   instance_eval(File.read(File.expand_path("~/.Brewfile.local")))

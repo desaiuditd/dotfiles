@@ -1,3 +1,52 @@
+[bootstrap.packages]
+
+"brew:git" = "latest"
+"brew:hostess" = "latest"
+"brew:htop" = "latest"
+"brew:iredis" = "latest"
+"brew:mas" = "latest"
+"brew:mtr" = "latest"
+"brew:openjdk" = "latest"
+"brew:rsync" = "latest"
+"brew:sqlite-rsync" = "latest"
+"brew:sqlite" = "latest"
+"brew:teamookla/speedtest/speedtest" = "latest"
+"brew:wget" = "latest"
+"brew:zsh-autocomplete" = "latest"
+"brew:zsh-completions" = "latest"
+"brew:zsh-syntax-highlighting" = "latest"
+
+"brew-cask:altair-graphql-client" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:bitwarden" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:brave-browser" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:cline-app" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:clocker" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:cmux" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:cyberduck" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:datagrip" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:font-fira-code-nerd-font" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:fork" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:handy" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:iptvnator" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:keycastr" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:librewolf" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:macshot" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:obsidian" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:orbstack" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:raspberry-pi-imager" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:raycast" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:redis-insight" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:rustdesk" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:tailscale-app" = "latest" # This app is not respecting the appdir setting.
+"brew-cask:telegram" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:visual-studio-code" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:whatsapp" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:zoom" = "latest" # This app is not respecting the appdir setting.
+
+"mas:1474276998" = "latest" # HP
+"mas:929507092" = "latest" # PhotoScape X
+"mas:1451685025" = "latest" # WireGuard
+
 [settings]
 node.corepack = true
 
@@ -54,6 +103,7 @@ prettier = "latest"
 python = "latest"
 ripgrep = "latest"
 rtk = "latest"
+ruby = "latest"
 starship = "latest"
 yq = "latest"
 zoxide = "latest"
