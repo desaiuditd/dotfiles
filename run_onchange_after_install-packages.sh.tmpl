@@ -8,4 +8,6 @@ brew bundle install --file=~/.Brewfile
 # File hash for .tool-versions to detect changes and trigger mise install if needed.
 # .tool-versions hash: {{ include "dot_config/mise/config.toml" | sha256sum }}
 
+mise bootstrap
 mise install
+mise up
