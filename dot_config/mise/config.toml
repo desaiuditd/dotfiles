@@ -49,6 +49,7 @@
 
 [settings]
 node.corepack = true
+self_update.auto = true
 
 [settings.github]
 credential_command = "gh auth token"
