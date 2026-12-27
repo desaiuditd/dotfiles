@@ -30,6 +30,7 @@
 "brew-cask:iptvnator" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:keycastr" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:librewolf" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:lm-studio" = "latest" # This app is not respecting the appdir setting.
 "brew-cask:macshot" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:obsidian" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:orbstack" = { version = "latest", appdir = "~/Applications" }
