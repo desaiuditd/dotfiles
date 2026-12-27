@@ -31,9 +31,11 @@
 "brew-cask:keycastr" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:librewolf" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:lm-studio" = "latest" # This app is not respecting the appdir setting.
+"brew-cask:losslesscut" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:macshot" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:obsidian" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:orbstack" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:pdfcraft" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:raspberry-pi-imager" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:raycast" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:redis-insight" = { version = "latest", appdir = "~/Applications" }
