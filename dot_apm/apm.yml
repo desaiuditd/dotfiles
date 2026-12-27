@@ -33,6 +33,7 @@ dependencies:
         - wayfinder
         - writing-for-agents
     - cursor/plugins/pstack/skills/technical-writing#c742dd6
+    - slidevjs/slidev#v53.5.2
   mcp: []
 includes: auto
 scripts: {}

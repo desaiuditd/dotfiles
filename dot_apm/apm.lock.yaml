@@ -680,6 +680,31 @@ dependencies:
   - path: skills/productivity/writing-for-agents/LICENSE
     source: LICENSE
     hash: sha256:0e7ac423bf2c6e223b7c5b156f8cf72da49d748e56a1641402c31f22ad07dbb5
+- repo_url: slidevjs/slidev
+  name: slidev
+  host: github.com
+  resolved_commit: d4f424fa62694a1e6f4156a68e0db55ec0b46010
+  resolved_ref: v53.5.2
+  version: 1.0.0
+  package_type: marketplace_plugin
+  content_hash: sha256:65d30c2147574bc2284c37995fe2ecd1e45a6a487d20e5673539247fcb6195d3
+  declared_license: MIT
+  carried_licenses:
+  - path: .apm/skills/slidev/LICENSE
+    source: LICENSE
+    hash: sha256:42ccc89fea49360da73708efaad553c018a4959baa1d7e51e4ff7b721e31b1a2
+  - path: skills/slidev/LICENSE
+    source: LICENSE
+    hash: sha256:42ccc89fea49360da73708efaad553c018a4959baa1d7e51e4ff7b721e31b1a2
+  native_plugin:
+    name: slidev
+    root: .agents/plugins/slidev
+    fingerprint: sha256:36ea33ac0807cce96aa57b429fee09562e5409dd4e28766d3e67bbb309aad011
+    marketplace:
+      name: apm-p-b5e33b31
+      path: ./.agents/plugins
+  native_declared:
+  - copilot
 - repo_url: vercel-labs/agent-browser
   name: 7806f76343b67d4b
   host: github.com
