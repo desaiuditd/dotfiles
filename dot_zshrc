@@ -40,6 +40,7 @@ eval "$(mise activate zsh)"
 eval "$(ngrok completion)"
 eval "$(starship init zsh)"
 eval "$(zoxide init zsh)"
+[ -s "$HOME/.bun/_bun" ] && source "$HOME/.bun/_bun"
 
 if type brew &>/dev/null; then
   # zsh-completions
