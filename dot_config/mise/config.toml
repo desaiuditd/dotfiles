@@ -16,6 +16,7 @@
 "brew:zsh-completions" = "latest"
 "brew:zsh-syntax-highlighting" = "latest"
 
+"brew-cask:agentsview" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:altair-graphql-client" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:bitwarden" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:brave-browser" = { version = "latest", appdir = "~/Applications" }
