@@ -34,6 +34,7 @@
 "brew-cask:losslesscut" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:macshot" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:obsidian" = { version = "latest", appdir = "~/Applications" }
+"brew-cask:opencode-desktop" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:orbstack" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:pdfcraft" = { version = "latest", appdir = "~/Applications" }
 "brew-cask:raspberry-pi-imager" = { version = "latest", appdir = "~/Applications" }
