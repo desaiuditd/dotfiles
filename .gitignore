@@ -1,6 +1,8 @@
 .vscode
 .DS_Store
 dot_apm/.agents
+dot_apm/.claude
 dot_apm/.github
-dot_apm/.gitignore
+dot_apm/.kiro
 dot_apm/apm_modules
+dot_apm/.gitignore

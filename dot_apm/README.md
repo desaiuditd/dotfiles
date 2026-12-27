@@ -7,11 +7,18 @@
 - Install the skill locally, as if you're installing the skill in a local repo.
 - `apm install desaiuditd/skills --skill git-commit-message`
 - `apm.lock.yaml` will be updated accordingly.
-- Below directories and files will be created and populated. But they are gitignored. Remove them after running `apm install` locally here in this repo.
+- Below directories and files will be created and populated. But they are gitignored. Remove them after running
+  `apm install` locally here in this repo.
   - `dot_apm/.agents`
+  - `dot_apm/.apm-local`
+  - `dot_apm/.claude`
+  - `dot_apm/.codex`
   - `dot_apm/.github`
-  - `dot_apm/.gitignore`
+  - `dot_apm/.kiro`
+  - `dot_apm/.opencode`
+  - `dot_apm/.windsurf`
   - `dot_apm/apm_modules`
+  - `dot_apm/.gitignore`
 
 ## Install the global skills actually via chezmoi
 
