@@ -1,9 +1,11 @@
 [bootstrap.packages]
 
 "brew:git" = "latest"
+"brew:grpcui" = "latest"
 "brew:hostess" = "latest"
 "brew:htop" = "latest"
 "brew:iredis" = "latest"
+"brew:lefthook" = "latest"
 "brew:mas" = "latest"
 "brew:mtr" = "latest"
 "brew:openjdk" = "latest"
