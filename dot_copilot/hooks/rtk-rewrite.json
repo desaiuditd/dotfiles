@@ -1,7 +1,7 @@
 {
   "version": 1,
   "hooks": {
-    "PreToolUse": [
+    "preToolUse": [
       {
         "type": "command",
         "command": "rtk hook copilot",
