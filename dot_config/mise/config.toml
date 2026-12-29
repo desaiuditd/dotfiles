@@ -1,5 +1,6 @@
 [bootstrap.packages]
 
+"brew:ffmpeg" = "latest"
 "brew:git" = "latest"
 "brew:grpcui" = "latest"
 "brew:hostess" = "latest"
